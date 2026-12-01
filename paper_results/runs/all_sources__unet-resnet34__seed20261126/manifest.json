@@ -1,0 +1,61 @@
+{
+  "run_name": "all_sources__unet-resnet34__seed20261126",
+  "split_file": "all_sources.json",
+  "split_sha256": "7a5c8636026d534505f8ec08663d8a750b5510d6f45c9a445112e3e918b78727",
+  "split_name": "all_sources",
+  "held_out_source": null,
+  "condition": "in_source",
+  "n_items": {
+    "train": 7043,
+    "val": 1145,
+    "test": 971
+  },
+  "limit": 0,
+  "args": {
+    "split": "splits\\all_sources.json",
+    "data_root": "C:\\research\\article-v3\\datasets\\crackseg9k\\extracted",
+    "out": "C:\\research\\article-v3\\pod-work\\runs",
+    "seed": 20261126,
+    "arch": "unet",
+    "encoder": "resnet34",
+    "no_pretrained": false,
+    "epochs": 40,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "size": 400,
+    "workers": 4,
+    "device": "auto",
+    "amp": "bf16",
+    "limit": 0,
+    "run_name": null
+  },
+  "threshold": 0.5,
+  "best_epoch": 36,
+  "best_val_iou": 0.5461997003807909,
+  "test_iou_dataset_level": 0.6087238857728229,
+  "test_iou_mean_image_by_source": {
+    "CFD": 0.4730386752846864,
+    "Ceramic": 0.2559243991395954,
+    "Crack500": 0.5788942453926094,
+    "DeepCrack": 0.6664994632187646,
+    "GAPS384": 0.4039198591043942,
+    "Masonry": 0.5894255193417012,
+    "Volker": 0.5731817079127449
+  },
+  "git_sha": "unknown",
+  "src_sha256": "86bd1339c9f366141be1d075e9398d180719a61c4f2b2401d11d0849bc9750f2",
+  "packages": {
+    "python": "3.14.3",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.4",
+    "segmentation_models_pytorch": "0.6.0",
+    "timm": "1.0.31",
+    "PIL": "13.0.0"
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "amp": "torch.bfloat16",
+  "train_seconds": 2871.2,
+  "host_os": "Windows-11-10.0.26200-SP0",
+  "cpu_threads": 32
+}

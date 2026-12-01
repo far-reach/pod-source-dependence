@@ -1,0 +1,45 @@
+{
+ "script": "src/paper_tables.py",
+ "inputs": {
+  "shift_0.5": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final\\r3\\tau0.5\\shift_length.csv",
+   "sha256": "1f12edbade9a7664a362aea707302cb9a902e8ac4ca9b7ca47dc6f9e62dea6e0"
+  },
+  "shift_0.25": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final\\r3\\tau0.25\\shift_length.csv",
+   "sha256": "96a56dc985d102e1e34d7652c0617151bacc294bd17b1e715a8572e9f9f8cb60"
+  },
+  "seed_summary_0.5": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final\\r3\\tau0.5\\seed_summary_length.csv",
+   "sha256": "fa1f1fd575c8fa2cba6cc88662181ea6f1b6974aed1186c712363be9674bcf3b"
+  },
+  "seed_summary_0.25": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final\\r3\\tau0.25\\seed_summary_length.csv",
+   "sha256": "5734357b366bb0eb5547af259c16ce6da6ee4bfccd23c4e45676cb5e73935f95"
+  },
+  "coverage_summary": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final\\r3\\coverage_summary.csv",
+   "sha256": "9000752c4704fa30c93054969484e121c43d5382324e5e415e0b7c1838a110d4"
+  },
+  "iou": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final_iou_fix\\iou.csv",
+   "sha256": "177f3bce7e47ce6b19e1ff95aecd51609fdb10bda4566856fa89b6da160e2b4f"
+  },
+  "corr": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final_corr\\transfer_correlation.csv",
+   "sha256": "dcb6303c5903a8809629ee867a03396b629a4e981fbfaa0e8e842ec11449946b"
+  },
+  "sources": {
+   "path": "index\\sources.csv",
+   "sha256": "32c8534bdc1209c4d8273619494bfa29248e7daa5ec98d69802b7744b4915f0b"
+  },
+  "width_summary": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_width_bias\\width_bias_summary.csv",
+   "sha256": "60ede70cef8607260d5b23e78d523e07fc0f3f2bf6b4c3907562ce8f8291570b"
+  },
+  "width_seed": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_width_bias\\width_bias_seed.csv",
+   "sha256": "97959e1850cd4a0199532abe81dc8f31a2ee781748d3dcf29cde99eed5e4519d"
+  }
+ }
+}

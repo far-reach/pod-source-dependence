@@ -1,0 +1,6 @@
+arch,source,n_seeds,missed_len_in_mean,missed_len_in_sd,missed_len_out_mean,missed_len_out_sd,missed_len_diff_mean,missed_len_diff_sd,n_diff_ci_above_0,missed_len_ratio_gmean,missed_len_ratio_min,missed_len_ratio_max,n_ratio_ci_above_1,n_a90_both_reached,a90_inflation_gmean
+unet-resnet34,Ceramic,5,0.6229,0.0364,0.703,0.0628,0.0802,0.0376,3,1.127,1.07,1.19,3,0,
+unet-resnet34,Crack500,5,0.0992,0.0025,0.7448,0.0249,0.6456,0.0243,5,7.508,7.14,7.83,5,0,
+unet-resnet34,DeepCrack,5,0.0254,0.0105,0.0494,0.0109,0.024,0.0174,1,2.13,1.29,6.9,1,5,1.358
+unet-resnet34,GAPS384,5,0.2182,0.0164,0.5921,0.0278,0.3739,0.0215,5,2.717,2.52,2.91,5,0,
+unet-resnet34,Masonry,5,0.2277,0.0479,0.738,0.0892,0.5103,0.0853,5,3.276,2.37,3.72,5,0,

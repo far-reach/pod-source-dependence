@@ -1,0 +1,9 @@
+in_source,transfer_loss,n_sources,spearman,spearman_p_exact,pearson,pearson_p_exact,spearman_seed_min,spearman_seed_max,pearson_seed_min,pearson_seed_max
+iou_in,iou_drop,7,0.214,0.662,0.377,0.4,0.107,0.429,0.339,0.402
+iou_in,iou_drop_rel,7,0.107,0.84,0.106,0.821,-0.071,0.107,-0.006,0.217
+iou_in,mldiff_0.5,7,0.036,0.963,0.327,0.488,0.036,0.179,0.25,0.41
+iou_in,mldiff_0.25,7,0.036,0.963,0.03,0.944,0.0,0.214,-0.051,0.098
+iou_in,cov_loss,7,-0.036,0.963,0.249,0.604,-0.071,0.107,0.202,0.304
+cov_in,cov_loss,7,-0.214,0.662,0.096,0.837,-0.214,-0.071,0.059,0.145
+mlin_0.5,mldiff_0.5,7,0.179,0.713,-0.188,0.766,-0.286,0.179,-0.247,-0.173
+mlin_0.25,mldiff_0.25,7,0.607,0.167,0.285,0.603,0.429,0.714,0.182,0.444

@@ -1,0 +1,8 @@
+arch,source,n_seeds,missed_len_in_mean,missed_len_in_sd,missed_len_out_mean,missed_len_out_sd,missed_len_diff_mean,missed_len_diff_sd,n_diff_ci_above_0,missed_len_ratio_gmean,missed_len_ratio_min,missed_len_ratio_max,n_ratio_ci_above_1,n_a90_both_reached,a90_inflation_gmean,cov_in_mean,cov_out_mean,cov_diff_mean,cov_diff_sd,n_cov_ci_below_0
+unet-resnet34,CFD,5,0.0705,0.0079,0.0896,0.0244,0.0191,0.0289,1,1.236,0.78,1.83,1,5,1.136,0.7154,0.7066,-0.0088,0.0328,2
+unet-resnet34,Ceramic,5,0.3524,0.049,0.5547,0.0536,0.2023,0.0486,4,1.581,1.34,1.8,4,0,,0.4092,0.3044,-0.1048,0.0161,5
+unet-resnet34,Crack500,5,0.0529,0.0037,0.5058,0.0402,0.4529,0.0404,5,9.553,8.52,10.87,5,0,,0.7718,0.3088,-0.463,0.0216,5
+unet-resnet34,DeepCrack,5,0.0099,0.0036,0.0233,0.0146,0.0134,0.0166,2,2.152,0.98,8.7,2,5,1.246,0.86,0.8558,-0.0042,0.0104,0
+unet-resnet34,GAPS384,5,0.1142,0.0139,0.5197,0.0299,0.4055,0.0301,5,4.57,3.73,5.07,5,0,,0.6438,0.3712,-0.2726,0.0209,5
+unet-resnet34,Masonry,5,0.165,0.0399,0.6737,0.0782,0.5087,0.0628,5,4.17,3.29,5.91,5,0,,0.6915,0.2259,-0.4656,0.0548,5
+unet-resnet34,Volker,5,0.0234,0.0034,0.0254,0.0033,0.002,0.0051,0,1.091,0.81,1.31,0,5,1.07,0.6044,0.5248,-0.0795,0.0091,5

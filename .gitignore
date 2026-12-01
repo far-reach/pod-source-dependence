@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+/data/
+/masks/
+/preds/
+/results/
+*.png
+!docs/*.png
+.DS_Store
+.pytest_cache/
+
+# split files rebuild byte-identically from partition.csv (python src/splits.py)
+splits/*.json
+!splits/manifest.json
+# trained weights never enter the repo
+*.pt
+*.pth
+*.onnx
+# local training output only; the per-model records live in paper_results/runs/
+/runs/

@@ -1,0 +1,6 @@
+arch,seed,n_sources,missed_len_in_mean,missed_len_out_mean,missed_len_diff_mean,n_missed_diff_ci_above_0,missed_len_ratio_geomean,n_ratio_undefined,n_missed_ratio_ci_above_1,n_a90_both_reached,a90_not_compared,a90_inflation_geomean,n_inflation_gt1,n_disjoint_a90,n_paired_ci_above_1
+unet-resnet34,20261126,5,0.1288,0.4749,0.3461,5,5.241,0,5,1,"Ceramic=not converged: in,out;Crack500=not converged: out;GAPS384=not converged: in;Masonry=not converged: out",1.077,1,0,0
+unet-resnet34,20261127,5,0.1267,0.4414,0.3148,5,3.967,0,5,1,"Ceramic=not converged: in,out;Crack500=not converged: out;GAPS384=not converged: in;Masonry=not converged: out",1.619,1,0,0
+unet-resnet34,20261128,5,0.152,0.4603,0.3083,4,3.385,0,4,0,"Ceramic=not converged: in,out;Crack500=not converged: out;DeepCrack=not converged: out;GAPS384=not converged: in;Masonry=not converged: out",,0,0,0
+unet-resnet34,20261129,5,0.1416,0.4231,0.2815,3,3.215,0,3,1,"Ceramic=not converged: in,out;Crack500=not converged: out;GAPS384=not converged: in;Masonry=not converged: out",0.781,0,0,0
+unet-resnet34,20261130,5,0.1224,0.4446,0.3223,4,3.345,0,4,1,"Ceramic=not converged: in,out;Crack500=not converged: out;GAPS384=not converged: in;Masonry=not converged: out",0.81,0,0,0

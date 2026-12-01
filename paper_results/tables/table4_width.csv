@@ -1,0 +1,8 @@
+Source,Matched cracks per seed,Held-out / in-source width,Range over seeds,Seeds above 1 / below 1,"Predicted / annotated, in-source"
+GAPS384,56,1.25,1.13 to 1.33,5 / 0,1.45
+DeepCrack,149,1.11,1.08 to 1.16,5 / 0,1.35
+CFD,24,1.09,1.05 to 1.11,5 / 0,-
+Ceramic,14,0.99,0.94 to 1.05,0 / 1,1.17
+Masonry,25,0.90,0.86 to 0.95,0 / 3,1.12
+Volker,60,0.89,0.88 to 0.91,0 / 5,-
+Crack500,291,0.72,0.69 to 0.76,0 / 5,1.45

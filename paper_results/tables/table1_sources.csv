@@ -1,0 +1,12 @@
+Source,Role,Images,Parent photographs,Test images,Test parents,Test cracks,Longest test crack (px)
+DeepCrack,test,443,143,89,27,234,1719
+Masonry,test,240,76,48,17,99,746
+Crack500,test,"3,126",442,628,93,"1,165",1532
+Volker,test,427,58,85,12,127,876
+CFD,test,118,118,24,24,59,1205
+GAPS384,test,383,239,77,44,223,714
+Ceramic,test,100,100,20,20,76,1185
+CrackTree200,training only,175,175,-,-,-,-
+Rissbilder,training only,"2,736",180,-,-,-,-
+SDNET2018,training only,"1,411",104,-,-,-,-
+Total,,"9,159","1,635",971,237,"1,983",

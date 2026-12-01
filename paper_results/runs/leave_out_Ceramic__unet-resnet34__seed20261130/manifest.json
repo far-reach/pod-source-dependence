@@ -1,0 +1,55 @@
+{
+  "run_name": "leave_out_Ceramic__unet-resnet34__seed20261130",
+  "split_file": "leave_out_Ceramic.json",
+  "split_sha256": "49c6d13563243249b43b1adb03c7d6b83b972553a566c74d148341ea65ea771a",
+  "split_name": "leave_out_Ceramic",
+  "held_out_source": "Ceramic",
+  "condition": "held_out",
+  "n_items": {
+    "train": 6973,
+    "val": 1135,
+    "test": 20
+  },
+  "limit": 0,
+  "args": {
+    "split": "splits\\leave_out_Ceramic.json",
+    "data_root": "C:\\research\\article-v3\\datasets\\crackseg9k\\extracted",
+    "out": "C:\\research\\article-v3\\pod-work\\runs",
+    "seed": 20261130,
+    "arch": "unet",
+    "encoder": "resnet34",
+    "no_pretrained": false,
+    "epochs": 40,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "size": 400,
+    "workers": 4,
+    "device": "auto",
+    "amp": "bf16",
+    "limit": 0,
+    "run_name": null
+  },
+  "threshold": 0.5,
+  "best_epoch": 35,
+  "best_val_iou": 0.5521361026615941,
+  "test_iou_dataset_level": 0.15064943966551286,
+  "test_iou_mean_image_by_source": {
+    "Ceramic": 0.15494827548840612
+  },
+  "git_sha": "unknown",
+  "src_sha256": "541ae6a6936a36c838224b9197d3ffa45fb87d9f59ca977687ff55f6ab943fa3",
+  "packages": {
+    "python": "3.14.3",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.4",
+    "segmentation_models_pytorch": "0.6.0",
+    "timm": "1.0.31",
+    "PIL": "13.0.0"
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "amp": "torch.bfloat16",
+  "train_seconds": 2900.1,
+  "host_os": "Windows-11-10.0.26200-SP0",
+  "cpu_threads": 32
+}

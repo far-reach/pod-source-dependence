@@ -1,0 +1,9 @@
+tau,in_source_measure,separable,transferred,order_best_first
+0.5,iou_in,False,CFD;DeepCrack,DeepCrack;Masonry;Crack500;Volker;CFD;GAPS384;Ceramic
+0.5,cov_in,False,CFD;DeepCrack,DeepCrack;Crack500;CFD;Masonry;GAPS384;Volker;Ceramic
+0.5,mlin_0.5,False,CFD;DeepCrack,DeepCrack;Crack500;Volker;CFD;GAPS384;Masonry;Ceramic
+0.5,mlin_0.25,False,CFD;DeepCrack,DeepCrack;Volker;Crack500;CFD;GAPS384;Masonry;Ceramic
+0.25,iou_in,False,CFD;DeepCrack;Volker,DeepCrack;Masonry;Crack500;Volker;CFD;GAPS384;Ceramic
+0.25,cov_in,False,CFD;DeepCrack;Volker,DeepCrack;Crack500;CFD;Masonry;GAPS384;Volker;Ceramic
+0.25,mlin_0.5,False,CFD;DeepCrack;Volker,DeepCrack;Crack500;Volker;CFD;GAPS384;Masonry;Ceramic
+0.25,mlin_0.25,False,CFD;DeepCrack;Volker,DeepCrack;Volker;Crack500;CFD;GAPS384;Masonry;Ceramic

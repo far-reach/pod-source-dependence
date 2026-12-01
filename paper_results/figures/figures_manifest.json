@@ -1,0 +1,91 @@
+{
+ "script": "src/paper_figures.py",
+ "inputs": {
+  "targets": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final\\r3\\targets.csv",
+   "sha256": "f32a1abced594cfc223f2a7332d2428989f6051dd8ecdf8ee0750bc38807e5c6"
+  },
+  "shift_0.5": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final\\r3\\tau0.5\\shift_length.csv",
+   "sha256": "1f12edbade9a7664a362aea707302cb9a902e8ac4ca9b7ca47dc6f9e62dea6e0"
+  },
+  "shift_0.25": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final\\r3\\tau0.25\\shift_length.csv",
+   "sha256": "96a56dc985d102e1e34d7652c0617151bacc294bd17b1e715a8572e9f9f8cb60"
+  },
+  "coverage_curve": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_final\\r3\\coverage_curve.csv",
+   "sha256": "d2bdcca2fb428d4df73277a04dc4a6b3f8d075b4627e75b9f2025edb2568a3ec"
+  },
+  "width_seed": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_width_bias\\width_bias_seed.csv",
+   "sha256": "97959e1850cd4a0199532abe81dc8f31a2ee781748d3dcf29cde99eed5e4519d"
+  },
+  "width_summary": {
+   "path": "C:\\research\\article-v3\\pod-work\\results_width_bias\\width_bias_summary.csv",
+   "sha256": "60ede70cef8607260d5b23e78d523e07fc0f3f2bf6b4c3907562ce8f8291570b"
+  }
+ },
+ "non_converged_fits": {
+  "tau0.5": {
+   "DeepCrack": {
+    "in_source": 0,
+    "held_out": 0
+   },
+   "Masonry": {
+    "in_source": 0,
+    "held_out": 2
+   },
+   "Crack500": {
+    "in_source": 0,
+    "held_out": 1
+   },
+   "Volker": {
+    "in_source": 0,
+    "held_out": 0
+   },
+   "CFD": {
+    "in_source": 0,
+    "held_out": 0
+   },
+   "GAPS384": {
+    "in_source": 0,
+    "held_out": 0
+   },
+   "Ceramic": {
+    "in_source": 0,
+    "held_out": 0
+   }
+  },
+  "tau0.25": {
+   "DeepCrack": {
+    "in_source": 0,
+    "held_out": 0
+   },
+   "Masonry": {
+    "in_source": 0,
+    "held_out": 2
+   },
+   "Crack500": {
+    "in_source": 0,
+    "held_out": 0
+   },
+   "Volker": {
+    "in_source": 0,
+    "held_out": 0
+   },
+   "CFD": {
+    "in_source": 0,
+    "held_out": 0
+   },
+   "GAPS384": {
+    "in_source": 0,
+    "held_out": 0
+   },
+   "Ceramic": {
+    "in_source": 0,
+    "held_out": 0
+   }
+  }
+ }
+}

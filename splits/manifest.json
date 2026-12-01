@@ -1,0 +1,78 @@
+{
+ "seed": 20261126,
+ "fractions": {
+  "train": 0.7,
+  "val": 0.1,
+  "test": 0.2
+ },
+ "fractions_train_only": {
+  "train": 0.85,
+  "val": 0.15,
+  "test": 0.0
+ },
+ "pod_sources": [
+  "Crack500",
+  "DeepCrack",
+  "Masonry",
+  "GAPS384",
+  "Ceramic",
+  "Volker",
+  "CFD"
+ ],
+ "train_only": [
+  "SDNET2018",
+  "CrackTree200",
+  "Rissbilder"
+ ],
+ "sources_csv_sha256": "32c8534bdc1209c4d8273619494bfa29248e7daa5ec98d69802b7744b4915f0b",
+ "files": {
+  "all_sources.json": {
+   "sha256": "7a5c8636026d534505f8ec08663d8a750b5510d6f45c9a445112e3e918b78727",
+   "train": 7043,
+   "val": 1145,
+   "test": 971
+  },
+  "leave_out_CFD.json": {
+   "sha256": "ba558823b2b269d881984f2de0f274eefbd581c5fe0ddadb79603fc49b88c535",
+   "train": 6961,
+   "val": 1133,
+   "test": 24
+  },
+  "leave_out_Ceramic.json": {
+   "sha256": "49c6d13563243249b43b1adb03c7d6b83b972553a566c74d148341ea65ea771a",
+   "train": 6973,
+   "val": 1135,
+   "test": 20
+  },
+  "leave_out_Crack500.json": {
+   "sha256": "18234c91b58275bf560c951650ad9217d9c9c8197c739b0ac7dc01f30487c3de",
+   "train": 4860,
+   "val": 830,
+   "test": 628
+  },
+  "leave_out_DeepCrack.json": {
+   "sha256": "1b3c1eb7e742c775acbb446b31ef7520314c9f8e8657af16e3d818fb6ec82712",
+   "train": 6735,
+   "val": 1099,
+   "test": 89
+  },
+  "leave_out_GAPS384.json": {
+   "sha256": "93ff62b0ff40fe3b43f9022bb7bd7be3b86ed09b5b9f8066b79f82b0a1ab744c",
+   "train": 6776,
+   "val": 1106,
+   "test": 77
+  },
+  "leave_out_Masonry.json": {
+   "sha256": "0e927048d9b15cd4056dd9a84423a9be9699612b7854cf941ac27adefa9ea28f",
+   "train": 6875,
+   "val": 1121,
+   "test": 48
+  },
+  "leave_out_Volker.json": {
+   "sha256": "526ea155014a2e66bf25a025a9441019bc8ae838050c71161d6b2596df42dac6",
+   "train": 6746,
+   "val": 1100,
+   "test": 85
+  }
+ }
+}

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+
+# result files are stored byte-exact so their SHA-256 matches the manifests
+paper_results/** -text

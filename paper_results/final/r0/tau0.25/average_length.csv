@@ -1,0 +1,6 @@
+arch,seed,n_sources,missed_len_in_mean,missed_len_out_mean,missed_len_diff_mean,n_missed_diff_ci_above_0,missed_len_ratio_geomean,n_ratio_undefined,n_missed_ratio_ci_above_1,n_a90_both_reached,a90_not_compared,a90_inflation_geomean,n_inflation_gt1,n_disjoint_a90,n_paired_ci_above_1
+unet-resnet34,20261126,7,0.1069,0.3607,0.2537,5,3.413,0,5,3,Ceramic=neither a90 reached;Crack500=held-out a90 > largest crack;GAPS384=held-out a90 > largest crack;Masonry=not converged: out,1.366,3,0,0
+unet-resnet34,20261127,7,0.106,0.3373,0.2314,6,2.842,0,6,3,Ceramic=neither a90 reached;Crack500=held-out a90 > largest crack;GAPS384=held-out a90 > largest crack;Masonry=held-out a90 > largest crack,1.738,3,0,1
+unet-resnet34,20261128,7,0.1255,0.3471,0.2216,4,2.43,0,4,3,Ceramic=neither a90 reached;Crack500=held-out a90 > largest crack;GAPS384=held-out a90 > largest crack;Masonry=held-out a90 > largest crack,1.133,2,0,0
+unet-resnet34,20261129,7,0.1187,0.3184,0.1998,3,2.158,0,3,3,Ceramic=neither a90 reached;Crack500=held-out a90 > largest crack;GAPS384=held-out a90 > largest crack;Masonry=not converged: out,0.738,0,0,0
+unet-resnet34,20261130,7,0.1059,0.3451,0.2392,4,2.403,0,4,3,Ceramic=neither a90 reached;Crack500=held-out a90 > largest crack;GAPS384=held-out a90 > largest crack;Masonry=held-out a90 > largest crack,1.007,1,0,0

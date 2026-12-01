@@ -1,0 +1,12 @@
+{
+ "runs": "C:\\research\\article-v3\\pod-work\\runs",
+ "data_root": "C:\\research\\article-v3\\datasets\\crackseg9k\\extracted",
+ "splits": "splits",
+ "out": "C:\\research\\article-v3\\pod-work\\results_final\\r0",
+ "tau": "[0.5, 0.25]",
+ "min_area": "10",
+ "link_radius": "0",
+ "n_boot": "2000",
+ "final": "True",
+ "expect_seeds": "5"
+}

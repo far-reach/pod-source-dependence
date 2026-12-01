@@ -1,0 +1,55 @@
+{
+  "run_name": "leave_out_Volker__unet-resnet34__seed20261126",
+  "split_file": "leave_out_Volker.json",
+  "split_sha256": "526ea155014a2e66bf25a025a9441019bc8ae838050c71161d6b2596df42dac6",
+  "split_name": "leave_out_Volker",
+  "held_out_source": "Volker",
+  "condition": "held_out",
+  "n_items": {
+    "train": 6746,
+    "val": 1100,
+    "test": 85
+  },
+  "limit": 0,
+  "args": {
+    "split": "splits\\leave_out_Volker.json",
+    "data_root": "C:\\research\\article-v3\\datasets\\crackseg9k\\extracted",
+    "out": "C:\\research\\article-v3\\pod-work\\runs",
+    "seed": 20261126,
+    "arch": "unet",
+    "encoder": "resnet34",
+    "no_pretrained": false,
+    "epochs": 40,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "size": 400,
+    "workers": 4,
+    "device": "auto",
+    "amp": "bf16",
+    "limit": 0,
+    "run_name": null
+  },
+  "threshold": 0.5,
+  "best_epoch": 39,
+  "best_val_iou": 0.5458423168079367,
+  "test_iou_dataset_level": 0.5030267824385471,
+  "test_iou_mean_image_by_source": {
+    "Volker": 0.5114662128663179
+  },
+  "git_sha": "unknown",
+  "src_sha256": "5a044f0830a71aff36a44cab1402d64c2ad2dc274e89b3f1bb3378a678836213",
+  "packages": {
+    "python": "3.14.3",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.4",
+    "segmentation_models_pytorch": "0.6.0",
+    "timm": "1.0.31",
+    "PIL": "13.0.0"
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "amp": "torch.bfloat16",
+  "train_seconds": 2672.8,
+  "host_os": "Windows-11-10.0.26200-SP0",
+  "cpu_threads": 32
+}

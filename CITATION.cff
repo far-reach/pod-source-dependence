@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Source dependence of probability of detection in learned crack segmentation: code and results"
+authors:
+  - family-names: Abtahi
+    given-names: Seyed Farhad
+    orcid: "https://orcid.org/0009-0007-8865-2300"
+    affiliation: "Independent Researcher, Istanbul, Türkiye"
+license: MIT
+version: 1.0.0
+type: software
+keywords:
+  - probability of detection
+  - crack segmentation
+  - domain shift
+  - inspection reliability
